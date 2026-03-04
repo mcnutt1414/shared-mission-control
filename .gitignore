@@ -1,0 +1,10 @@
+# Generated dashboards in projects (not in this repo)
+# dashboard.html is committed here as a reference/test artifact
+
+# OS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
